@@ -9,3 +9,5 @@ Pokračování repozitáře [maps](https://github.com/JonGold83/maps) (limit Git
 | `klecany-2026-08-29` | Stavba Klecany (domy), 29. 8. 2026 | WebODM projekt 4 (Stavba 11, M3E bez RTK, 226 fotek), GSD 1,0 cm; výšky 312,1–341,2 m |
 | `klecany-2025-07-05` | Stavba Klecany (domy), 5. 7. 2025 | WebODM projekt 4 (Stavba 06, Air 2S, 211 fotek), GSD 1,1 cm; výšky 249,2–274,1 m (bez RTK) |
 | `klecany-2025-06-14` | Stavba Klecany (domy), 14. 6. 2025 | WebODM projekt 4 (Stavba 05, Air 2S, 220 fotek); výšky 195,4–218,6 m (bez RTK) |
+| `klecany-2025-06-07` | Stavba Klecany (domy), 7. 6. 2025 | WebODM projekt 4 (Stavba 04, Air 2S, 148 fotek), GSD 1,6 cm; výšky 261,8–289,9 m (bez RTK) |
+| `klecany-2025-05-31` | Stavba Klecany (domy), 31. 5. 2025 | WebODM projekt 4 (Stavba 03, Air 2S, 133 fotek), GSD 1,5 cm; výšky 201,0–223,7 m (bez RTK) |
