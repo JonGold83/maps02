@@ -1,3 +1,11 @@
-# maps02
+# Mapy 2 – dlaždice ortofot pro jongold83.github.io/JonGaussianSplatts
 
-Dlaždice map pro https://jongold83.github.io/JonGaussianSplatts/ (pokračování repozitáře maps).
+Pokračování repozitáře [maps](https://github.com/JonGold83/maps) (limit GitHub Pages je 1 GB na web). Struktura je stejná:
+`<lokalita-datum>/ortho|dsm/{z}/{x}/{y}.webp` (XYZ, Web Mercator) a `elev/{z}/{x}/{y}.png` (Terrarium: výška = R·256 + G + B/256 − 32768 m).
+
+| Složka | Lokalita | Zdroj |
+|---|---|---|
+| `klecany-2026-10-17` | Stavba Klecany (domy), 17. 10. 2026 | WebODM projekt 4 (Stavba 12, M3E RTK fix, 166 fotek), GSD 1,0 cm; výšky 309,5–338,8 m |
+| `klecany-2026-08-29` | Stavba Klecany (domy), 29. 8. 2026 | WebODM projekt 4 (Stavba 11, M3E bez RTK, 226 fotek), GSD 1,0 cm; výšky 312,1–341,2 m |
+| `klecany-2025-07-05` | Stavba Klecany (domy), 5. 7. 2025 | WebODM projekt 4 (Stavba 06, Air 2S, 211 fotek), GSD 1,1 cm; výšky 249,2–274,1 m (bez RTK) |
+| `klecany-2025-06-14` | Stavba Klecany (domy), 14. 6. 2025 | WebODM projekt 4 (Stavba 05, Air 2S, 220 fotek); výšky 195,4–218,6 m (bez RTK) |
