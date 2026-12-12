@@ -5,6 +5,10 @@ Pokračování repozitáře [maps](https://github.com/JonGold83/maps) (limit Git
 
 | Složka | Lokalita | Zdroj |
 |---|---|---|
+| `bydli-2026-10-17` | Stavba Bydlí, 17. 10. 2026 | WebODM projekt 7 (M3E RTK fix, 174 fotek), GSD 1,0 cm; výšky 300,9–347,2 m |
+| `bydli-2026-08-29` | Stavba Bydlí, 29. 8. 2026 | WebODM projekt 7 (M3E bez RTK, 221 fotek), GSD 1,0 cm; výšky 318,8–351,8 m |
+| `bydli-2025-08-10` | Stavba Bydlí, 10. 8. 2025 | WebODM projekt 7 (Mini 4 Pro, 88 fotek), GSD 3,5 cm, ortofoto jen do z21, DSM do z20; výšky 181,6–209,4 m (bez RTK) |
+| `bydli-2025-07-05` | Stavba Bydlí, 5. 7. 2025 | WebODM projekt 7 (201 fotek, bez RTK), GSD 1,2 cm; výšky 258,9–283,7 m (bez RTK) |
 | `klecany-2026-10-17` | Stavba Klecany (domy), 17. 10. 2026 | WebODM projekt 4 (Stavba 12, M3E RTK fix, 166 fotek), GSD 1,0 cm; má i dlaždice z23 (1,2 cm/px); výšky 309,5–338,8 m |
 | `klecany-2026-08-29` | Stavba Klecany (domy), 29. 8. 2026 | WebODM projekt 4 (Stavba 11, M3E bez RTK, 226 fotek), GSD 1,0 cm; výšky 312,1–341,2 m |
 | `klecany-2025-07-05` | Stavba Klecany (domy), 5. 7. 2025 | WebODM projekt 4 (Stavba 06, Air 2S, 211 fotek), GSD 1,1 cm; výšky 249,2–274,1 m (bez RTK) |
