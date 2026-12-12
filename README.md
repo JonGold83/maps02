@@ -12,4 +12,4 @@ Pokračování repozitáře [maps](https://github.com/JonGold83/maps) (limit Git
 | `klecany-2025-06-07` | Stavba Klecany (domy), 7. 6. 2025 | WebODM projekt 4 (Stavba 04, Air 2S, 148 fotek), GSD 1,6 cm; výšky 261,8–289,9 m (bez RTK) |
 | `klecany-2025-05-31` | Stavba Klecany (domy), 31. 5. 2025 | WebODM projekt 4 (Stavba 03, Air 2S, 133 fotek), GSD 1,5 cm; výšky 201,0–223,7 m (bez RTK) |
 | `klecany-2025-05-04` | Stavba Klecany (domy), 4. 5. 2025 | WebODM projekt 4 (Stavba 02, Air 2S, 260 fotek), GSD 0,98 cm; ortofoto do z23; výšky 283,5–300,7 m (bez RTK) |
-| `klecany-2025-04-20` | Stavba Klecany (domy), 20. 4. 2025 | WebODM projekt 4 (Stavba 01, Air 2S, 100 fotek), GSD 1,4 cm; výšky 301,4–319,9 m (bez RTK, na krajích zkreslené) |
+| `klecany-2025-04-20` | Stavba Klecany (domy), 20. 4. 2025 | WebODM projekt 6 (přepočet s 16 vlícovacími body a kalibrací objektivu z letu 14. 6. 2025, Air 2S, 100 fotek), GSD 1,2 cm; výšky 316,2–333,5 m (elipsoidické, kontrolní body ±5 cm poloha, ±8 cm výška) |
