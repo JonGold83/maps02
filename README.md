@@ -5,6 +5,8 @@ Pokračování repozitáře [maps](https://github.com/JonGold83/maps) (limit Git
 
 | Složka | Lokalita | Zdroj |
 |---|---|---|
+| `klecany-2026-12-12` | Stavba Klecany (domy), 12. 12. 2026 | WebODM projekt 4 (Stavba 13, M3E RTK fix, 153 fotek), GSD 1,0 cm; výšky 316,3–338,3 m |
+| `skola-2026-12-12` | Stavba školy, 12. 12. 2026 | WebODM projekt 5 (SKOLA 12, M3E RTK fix, 146 fotek), GSD 1,0 cm; výšky 318,1–341,0 m |
 | `bydli-2026-10-17` | Stavba Bydlí, 17. 10. 2026 | WebODM projekt 7 (M3E RTK fix, 174 fotek), GSD 1,0 cm; výšky 300,9–347,2 m |
 | `bydli-2026-08-29` | Stavba Bydlí, 29. 8. 2026 | WebODM projekt 7 (M3E bez RTK, 221 fotek), GSD 1,0 cm; výšky 318,8–351,8 m |
 | `bydli-2025-08-10` | Stavba Bydlí, 10. 8. 2025 | WebODM projekt 7 (Mini 4 Pro, 88 fotek), GSD 3,5 cm, ortofoto jen do z21, DSM do z20; výšky 181,6–209,4 m (bez RTK) |
