@@ -5,6 +5,8 @@ Pokračování repozitáře [maps](https://github.com/JonGold83/maps) (limit Git
 
 | Složka | Lokalita | Zdroj |
 |---|---|---|
+| `horomerice-2026-11-22` | Deponie Horoměřice, 22. 11. 2026 | WebODM projekt 8 (M3E RTK fix, 418 fotek), GSD 1,0 cm; výšky 370,2–394,4 m |
+| `horomerice-2026-07-29` | Deponie Horoměřice, 29. 7. 2026 | WebODM projekt 8 (M3E bez RTK, 415 fotek), GSD 1,0 cm; výšky 367,0–392,3 m |
 | `klecany-2026-12-12` | Stavba Klecany (domy), 12. 12. 2026 | WebODM projekt 4 (Stavba 13, M3E RTK fix, 153 fotek), GSD 1,0 cm; výšky 316,3–338,3 m |
 | `skola-2026-12-12` | Stavba školy, 12. 12. 2026 | WebODM projekt 5 (SKOLA 12, M3E RTK fix, 146 fotek), GSD 1,0 cm; výšky 318,1–341,0 m |
 | `bydli-2026-10-17` | Stavba Bydlí, 17. 10. 2026 | WebODM projekt 7 (M3E RTK fix, 174 fotek), GSD 1,0 cm; výšky 300,9–347,2 m |
@@ -19,3 +21,5 @@ Pokračování repozitáře [maps](https://github.com/JonGold83/maps) (limit Git
 | `klecany-2025-05-31` | Stavba Klecany (domy), 31. 5. 2025 | WebODM projekt 4 (Stavba 03, Air 2S, 133 fotek), GSD 1,5 cm; výšky 201,0–223,7 m (bez RTK) |
 | `klecany-2025-05-04` | Stavba Klecany (domy), 4. 5. 2025 | WebODM projekt 4 (Stavba 02, Air 2S, 260 fotek), GSD 0,98 cm; ortofoto do z23; výšky 283,5–300,7 m (bez RTK) |
 | `klecany-2025-04-20` | Stavba Klecany (domy), 20. 4. 2025 | WebODM projekt 6 (přepočet s 16 vlícovacími body a kalibrací objektivu z letu 14. 6. 2025, Air 2S, 100 fotek), GSD 1,2 cm; výšky 316,2–333,5 m (elipsoidické, kontrolní body ±5 cm poloha, ±8 cm výška) |
+
+14. 12. 2026: verze bez RTK (klecany 2025-05-04 … 2026-08-29, bydli-2025-08-10) nahrazeny narovnanými dlaždicemi (afinní převzorkování na let s RTK, ±5–20 cm); posun (shift) v maps.js už nemají.
