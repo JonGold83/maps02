@@ -9,6 +9,9 @@ Pokračování repozitáře [maps](https://github.com/JonGold83/maps) (limit Git
 | `horomerice-2026-07-29` | Deponie Horoměřice, 29. 7. 2026 | WebODM projekt 8 (M3E bez RTK, 415 fotek), GSD 1,0 cm; výšky 367,0–392,3 m |
 | `klecany-2026-12-12` | Stavba Klecany (domy), 12. 12. 2026 | WebODM projekt 4 (Stavba 13, M3E RTK fix, 153 fotek), GSD 1,0 cm; výšky 316,3–338,3 m |
 | `skola-2026-12-12` | Stavba školy, 12. 12. 2026 | WebODM projekt 5 (SKOLA 12, M3E RTK fix, 146 fotek), GSD 1,0 cm; výšky 318,1–341,0 m |
+| `suchdol-hrbitov-2026-11-07` | Kaple Suchdol – jen hřbitov, 7. 11. 2026 | WebODM projekt 9 (Hřbitov 20 m, M3E RTK, 260 fotek), GSD 1,0 cm; výšky 307,8–326,0 m |
+| `suchdol-hrbitov35-2026-11-07` | Kaple Suchdol – jen hřbitov, 7. 11. 2026 (35 m) | WebODM projekt 9 (Hřbitov 35 m, M3E RTK, 127 fotek); výšky 307,6–329,7 m |
+| `suchdol-hrbitov-2025-04-22` | Kaple Suchdol – jen hřbitov, 22. 4. 2025 | WebODM projekt 9 (Hřbitov 20 m, Air 2S, 127 fotek), bez RTK, posun [-0,69, -0,48] m |
 | `bydli-2026-10-17` | Stavba Bydlí, 17. 10. 2026 | WebODM projekt 7 (M3E RTK fix, 174 fotek), GSD 1,0 cm; výšky 300,9–347,2 m |
 | `bydli-2026-08-29` | Stavba Bydlí, 29. 8. 2026 | WebODM projekt 7 (M3E bez RTK, 221 fotek), GSD 1,0 cm; výšky 318,8–351,8 m |
 | `bydli-2025-08-10` | Stavba Bydlí, 10. 8. 2025 | WebODM projekt 7 (Mini 4 Pro, 88 fotek), GSD 3,5 cm, ortofoto jen do z21, DSM do z20; výšky 181,6–209,4 m (bez RTK) |
