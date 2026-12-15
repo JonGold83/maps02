@@ -12,6 +12,9 @@ Pokračování repozitáře [maps](https://github.com/JonGold83/maps) (limit Git
 | `suchdol-hrbitov-2026-11-07` | Kaple Suchdol – jen hřbitov, 7. 11. 2026 | WebODM projekt 9 (Hřbitov 20 m, M3E RTK, 260 fotek), GSD 1,0 cm; výšky 307,8–326,0 m |
 | `suchdol-hrbitov35-2026-11-07` | Kaple Suchdol – jen hřbitov, 7. 11. 2026 (35 m) | WebODM projekt 9 (Hřbitov 35 m, M3E RTK, 127 fotek); výšky 307,6–329,7 m |
 | `suchdol-hrbitov-2025-04-22` | Kaple Suchdol – jen hřbitov, 22. 4. 2025 | WebODM projekt 9 (Hřbitov 20 m, Air 2S, 127 fotek), bez RTK, posun [-0,69, -0,48] m |
+| `suchdol-2026-11-07` | Hřbitov a kaple Suchdol, 7. 11. 2026 | WebODM projekt 9 (hřbitov a kostel, M3E RTK, 220 fotek), GSD 1,0 cm; výšky 301,4–330,5 m |
+| `suchdol-2025-04-22` | Hřbitov a kaple Suchdol, 22. 4. 2025 | WebODM projekt 9 (kostel a hřbitov, Air 2S, 136 fotek), bez RTK, posun [-0,08, 0,36] m |
+| `domy-2026-09-03` | Domy nad Vltavským údolím, 3. 9. 2026 | WebODM projekt 3 (M3E PPK, 216 fotek), GSD 1,3 cm; výšky 302,9–332,7 m, bez posunu |
 | `bydli-2026-10-17` | Stavba Bydlí, 17. 10. 2026 | WebODM projekt 7 (M3E RTK fix, 174 fotek), GSD 1,0 cm; výšky 300,9–347,2 m |
 | `bydli-2026-08-29` | Stavba Bydlí, 29. 8. 2026 | WebODM projekt 7 (M3E bez RTK, 221 fotek), GSD 1,0 cm; výšky 318,8–351,8 m |
 | `bydli-2025-08-10` | Stavba Bydlí, 10. 8. 2025 | WebODM projekt 7 (Mini 4 Pro, 88 fotek), GSD 3,5 cm, ortofoto jen do z21, DSM do z20; výšky 181,6–209,4 m (bez RTK) |
